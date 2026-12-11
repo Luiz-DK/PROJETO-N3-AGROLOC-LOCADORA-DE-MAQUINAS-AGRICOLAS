@@ -1,0 +1,5 @@
+Trator;T-01;John Deere 6125J;2022;DISPONIVEL;125.0
+Colheitadeira;C-01;Case 7250;2021;DISPONIVEL;9.0
+Pulverizador;P-01;Jacto Uniport;2020;DISPONIVEL;3000.0
+Trator;T-02;New Holland T7;2020;LOCADA;180.0
+Pulverizador;P-02;Stara Imperador;2023;DISPONIVEL;2500.0
